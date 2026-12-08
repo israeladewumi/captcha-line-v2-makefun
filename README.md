@@ -15,8 +15,9 @@ No human respects my time.
 
 The machine fails you for the one thing no human does: solving
 its test quickly and considerately. Competence dressed as
-courtesy is treated as robot evidence, and the verdict lands
-before the compliment turns into the accusation.
+courtesy is treated as robot evidence. The verdict lands first,
+the middle beat reads as a compliment for half a second, and
+the final beat turns it into the accusation.
 
 ## Run
 

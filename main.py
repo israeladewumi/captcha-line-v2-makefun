@@ -49,6 +49,8 @@ def validate(text):
         raise ValueError("entry must stay on one line")
     if not text.startswith("Verification failed."):
         raise ValueError("entry must open with the machine's verdict")
+    if "You solved it" not in text:
+        raise ValueError("entry must address the tested human directly")
     if text.count(".") != 3:
         raise ValueError("entry must keep its three-beat shape")
     for fragment in REQUIRED_FRAGMENTS:
